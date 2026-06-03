@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 13334 15556" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(5.55556,0,0,5.55556,0,0)">
+        <g transform="matrix(0.921769,0,0,0.921769,91.8641,111.873)">
+            <path d="M2200,1300L1800,1700L1400,1700L1050,2050L1050,1700L600,1700L600,200L2200,200L2200,1300Z" style="fill:white;fill-rule:nonzero;"/>
+            <g transform="matrix(0.864452,0,0,0.864452,158.053,195.138)">
+                <g id="Layer_1-2">
+                    <path d="M500,0L0,500L0,2300L600,2300L600,2800L1100,2300L1500,2300L2400,1400L2400,0L500,0ZM2200,1300L1800,1700L1400,1700L1050,2050L1050,1700L600,1700L600,200L2200,200L2200,1300Z" style="fill-rule:nonzero;"/>
+                    <rect x="1700" y="550" width="200" height="600"/>
+                    <rect x="1150" y="550" width="200" height="600"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
